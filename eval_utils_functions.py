@@ -205,6 +205,11 @@ def table_teds(pred_html: str, gt_html: str) -> float:
 
 # ----------------------------
 # Example
+
+#It supports table, thead, tbody, tfoot, tr, td, th
+#It includes rowspan and colspan penalties
+#Text differences inside cells are handled with normalized Levenshtein distance
+#Extra or missing rows/cells reduce the score naturally
 # ----------------------------
 if __name__ == "__main__":
     gt = """
